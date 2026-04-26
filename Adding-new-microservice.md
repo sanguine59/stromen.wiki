@@ -5,7 +5,10 @@ Open your terminal in the root folder of the project and run (example):
 `npx @nestjs/cli new catalog-service --package-manager npm`
 
 **Step 2: Add the Dockerfile**
-Create a `Dockerfile` inside your new `catalog-service/` folder. You can copy the one from `upload-service`, but make sure to remove the FFmpeg line if this service doesn't process video!
+Create a `Dockerfile` inside your new `catalog-service/` folder.
+
+**Step 3: Add the service into docker-compose.yml**
+(example)
 ```dockerfile
 FROM node:20-alpine
 WORKDIR /usr/src/app
